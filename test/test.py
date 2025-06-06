@@ -5,7 +5,8 @@ import os
 # Додаємо директорію src до шляху пошуку модулів, щоб імпортувати labyrinth_solver
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../src")))
 
-from labirynth_solver import  find_shortest_path, read_labyrinth_from_file
+from src.labirynth_solver import  find_shortest_path
+
 
 class TestLabyrinthSolver(unittest.TestCase):
 

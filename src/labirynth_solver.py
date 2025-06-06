@@ -83,8 +83,8 @@ def find_shortest_path(labyrinth, start, end):
 
 
 if __name__ == "__main__":
-    input_file = "input.txt"
-    output_file = "output.txt"
+    input_file = "../input.txt"
+    output_file = "../output.txt"
 
     data = read_labyrinth_from_file(input_file)
 
