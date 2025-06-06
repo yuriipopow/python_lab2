@@ -1,5 +1,5 @@
 import unittest
-from tree import BinaryTree, is_tree_balancedl
+from src.tree import BinaryTree, is_tree_balanced
 
 
 class TestBinaryTree(unittest.TestCase):
