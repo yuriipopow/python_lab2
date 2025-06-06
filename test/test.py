@@ -1,5 +1,5 @@
 import unittest
-from main import zigzag_traversal
+from src.main import zigzag_traversal
 
 class TestZigzagTraversal(unittest.TestCase):
     def test_5x5(self):
