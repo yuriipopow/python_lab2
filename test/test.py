@@ -1,5 +1,5 @@
 import  unittest
-from main import find_min_square_board_size
+from src.main import find_min_square_board_size
 
 class TestMinSquareBoardSize(unittest.TestCase):
     def test_small_cases(self):
