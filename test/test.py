@@ -1,5 +1,5 @@
 import unittest
-from main import rabin_karp
+from src.main import rabin_karp
 
 class TestRabinKarp(unittest.TestCase):
     def test_found_once(self):
